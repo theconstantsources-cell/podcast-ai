@@ -1,0 +1,16 @@
+# Generated media + work files (regenerate via make_sample.py / pipeline.py).
+# Ignored by extension so small JSON artifacts under out/ are still committed.
+*.mp4
+*.wav
+*.png
+*.srt
+**/work/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Whisper model cache
+.cache/

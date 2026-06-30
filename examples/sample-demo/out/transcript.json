@@ -1,0 +1,783 @@
+{
+  "language": "en",
+  "duration": 54.359,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.246,
+      "text": "Welcome back to the show, today we are talking about focus."
+    },
+    {
+      "start": 4.426,
+      "end": 9.497,
+      "text": "So here is a question, why do most people struggle to finish what they start?"
+    },
+    {
+      "start": 9.677,
+      "end": 15.04,
+      "text": "I think the biggest mistake is that people confuse being busy with being productive."
+    },
+    {
+      "start": 15.22,
+      "end": 20.404,
+      "text": "Right, and the truth is that doing fewer things actually gets you more results."
+    },
+    {
+      "start": 20.584,
+      "end": 25.905,
+      "text": "Because every time you switch tasks, your brain pays a hidden tax in attention."
+    },
+    {
+      "start": 26.085,
+      "end": 32.727,
+      "text": "The reason deep work matters is that it compounds, one focused hour beats five distracted ones."
+    },
+    {
+      "start": 32.907,
+      "end": 38.932,
+      "text": "So the secret is simple, protect one block of time and guard it like it is sacred."
+    },
+    {
+      "start": 39.112,
+      "end": 44.115,
+      "text": "That is a powerful idea, and honestly it changed how I run my entire week."
+    },
+    {
+      "start": 44.295,
+      "end": 49.138,
+      "text": "Anyway, let us take a quick break and we will be right back after this."
+    },
+    {
+      "start": 49.318,
+      "end": 54.179,
+      "text": "Okay we are back, let us get into the listener questions for this episode."
+    }
+  ],
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.386,
+      "word": "Welcome"
+    },
+    {
+      "start": 0.386,
+      "end": 0.772,
+      "word": " back"
+    },
+    {
+      "start": 0.772,
+      "end": 1.158,
+      "word": " to"
+    },
+    {
+      "start": 1.158,
+      "end": 1.544,
+      "word": " the"
+    },
+    {
+      "start": 1.544,
+      "end": 1.93,
+      "word": " show,"
+    },
+    {
+      "start": 1.93,
+      "end": 2.316,
+      "word": " today"
+    },
+    {
+      "start": 2.316,
+      "end": 2.702,
+      "word": " we"
+    },
+    {
+      "start": 2.702,
+      "end": 3.088,
+      "word": " are"
+    },
+    {
+      "start": 3.088,
+      "end": 3.474,
+      "word": " talking"
+    },
+    {
+      "start": 3.474,
+      "end": 3.86,
+      "word": " about"
+    },
+    {
+      "start": 3.86,
+      "end": 4.246,
+      "word": " focus."
+    },
+    {
+      "start": 4.426,
+      "end": 4.764,
+      "word": "So"
+    },
+    {
+      "start": 4.764,
+      "end": 5.103,
+      "word": " here"
+    },
+    {
+      "start": 5.103,
+      "end": 5.441,
+      "word": " is"
+    },
+    {
+      "start": 5.441,
+      "end": 5.779,
+      "word": " a"
+    },
+    {
+      "start": 5.779,
+      "end": 6.117,
+      "word": " question,"
+    },
+    {
+      "start": 6.117,
+      "end": 6.455,
+      "word": " why"
+    },
+    {
+      "start": 6.455,
+      "end": 6.793,
+      "word": " do"
+    },
+    {
+      "start": 6.793,
+      "end": 7.131,
+      "word": " most"
+    },
+    {
+      "start": 7.131,
+      "end": 7.469,
+      "word": " people"
+    },
+    {
+      "start": 7.469,
+      "end": 7.807,
+      "word": " struggle"
+    },
+    {
+      "start": 7.807,
+      "end": 8.145,
+      "word": " to"
+    },
+    {
+      "start": 8.145,
+      "end": 8.483,
+      "word": " finish"
+    },
+    {
+      "start": 8.483,
+      "end": 8.821,
+      "word": " what"
+    },
+    {
+      "start": 8.821,
+      "end": 9.159,
+      "word": " they"
+    },
+    {
+      "start": 9.159,
+      "end": 9.497,
+      "word": " start?"
+    },
+    {
+      "start": 9.677,
+      "end": 10.06,
+      "word": "I"
+    },
+    {
+      "start": 10.06,
+      "end": 10.443,
+      "word": " think"
+    },
+    {
+      "start": 10.443,
+      "end": 10.826,
+      "word": " the"
+    },
+    {
+      "start": 10.826,
+      "end": 11.209,
+      "word": " biggest"
+    },
+    {
+      "start": 11.209,
+      "end": 11.592,
+      "word": " mistake"
+    },
+    {
+      "start": 11.592,
+      "end": 11.975,
+      "word": " is"
+    },
+    {
+      "start": 11.975,
+      "end": 12.359,
+      "word": " that"
+    },
+    {
+      "start": 12.359,
+      "end": 12.742,
+      "word": " people"
+    },
+    {
+      "start": 12.742,
+      "end": 13.125,
+      "word": " confuse"
+    },
+    {
+      "start": 13.125,
+      "end": 13.508,
+      "word": " being"
+    },
+    {
+      "start": 13.508,
+      "end": 13.891,
+      "word": " busy"
+    },
+    {
+      "start": 13.891,
+      "end": 14.274,
+      "word": " with"
+    },
+    {
+      "start": 14.274,
+      "end": 14.657,
+      "word": " being"
+    },
+    {
+      "start": 14.657,
+      "end": 15.04,
+      "word": " productive."
+    },
+    {
+      "start": 15.22,
+      "end": 15.591,
+      "word": "Right,"
+    },
+    {
+      "start": 15.591,
+      "end": 15.961,
+      "word": " and"
+    },
+    {
+      "start": 15.961,
+      "end": 16.331,
+      "word": " the"
+    },
+    {
+      "start": 16.331,
+      "end": 16.701,
+      "word": " truth"
+    },
+    {
+      "start": 16.701,
+      "end": 17.072,
+      "word": " is"
+    },
+    {
+      "start": 17.072,
+      "end": 17.442,
+      "word": " that"
+    },
+    {
+      "start": 17.442,
+      "end": 17.812,
+      "word": " doing"
+    },
+    {
+      "start": 17.812,
+      "end": 18.182,
+      "word": " fewer"
+    },
+    {
+      "start": 18.182,
+      "end": 18.553,
+      "word": " things"
+    },
+    {
+      "start": 18.553,
+      "end": 18.923,
+      "word": " actually"
+    },
+    {
+      "start": 18.923,
+      "end": 19.293,
+      "word": " gets"
+    },
+    {
+      "start": 19.293,
+      "end": 19.663,
+      "word": " you"
+    },
+    {
+      "start": 19.663,
+      "end": 20.034,
+      "word": " more"
+    },
+    {
+      "start": 20.034,
+      "end": 20.404,
+      "word": " results."
+    },
+    {
+      "start": 20.584,
+      "end": 20.964,
+      "word": "Because"
+    },
+    {
+      "start": 20.964,
+      "end": 21.344,
+      "word": " every"
+    },
+    {
+      "start": 21.344,
+      "end": 21.724,
+      "word": " time"
+    },
+    {
+      "start": 21.724,
+      "end": 22.104,
+      "word": " you"
+    },
+    {
+      "start": 22.104,
+      "end": 22.484,
+      "word": " switch"
+    },
+    {
+      "start": 22.484,
+      "end": 22.864,
+      "word": " tasks,"
+    },
+    {
+      "start": 22.864,
+      "end": 23.244,
+      "word": " your"
+    },
+    {
+      "start": 23.244,
+      "end": 23.624,
+      "word": " brain"
+    },
+    {
+      "start": 23.624,
+      "end": 24.004,
+      "word": " pays"
+    },
+    {
+      "start": 24.004,
+      "end": 24.385,
+      "word": " a"
+    },
+    {
+      "start": 24.385,
+      "end": 24.765,
+      "word": " hidden"
+    },
+    {
+      "start": 24.765,
+      "end": 25.145,
+      "word": " tax"
+    },
+    {
+      "start": 25.145,
+      "end": 25.525,
+      "word": " in"
+    },
+    {
+      "start": 25.525,
+      "end": 25.905,
+      "word": " attention."
+    },
+    {
+      "start": 26.085,
+      "end": 26.5,
+      "word": "The"
+    },
+    {
+      "start": 26.5,
+      "end": 26.915,
+      "word": " reason"
+    },
+    {
+      "start": 26.915,
+      "end": 27.33,
+      "word": " deep"
+    },
+    {
+      "start": 27.33,
+      "end": 27.745,
+      "word": " work"
+    },
+    {
+      "start": 27.745,
+      "end": 28.16,
+      "word": " matters"
+    },
+    {
+      "start": 28.16,
+      "end": 28.576,
+      "word": " is"
+    },
+    {
+      "start": 28.576,
+      "end": 28.991,
+      "word": " that"
+    },
+    {
+      "start": 28.991,
+      "end": 29.406,
+      "word": " it"
+    },
+    {
+      "start": 29.406,
+      "end": 29.821,
+      "word": " compounds,"
+    },
+    {
+      "start": 29.821,
+      "end": 30.236,
+      "word": " one"
+    },
+    {
+      "start": 30.236,
+      "end": 30.651,
+      "word": " focused"
+    },
+    {
+      "start": 30.651,
+      "end": 31.066,
+      "word": " hour"
+    },
+    {
+      "start": 31.066,
+      "end": 31.481,
+      "word": " beats"
+    },
+    {
+      "start": 31.481,
+      "end": 31.897,
+      "word": " five"
+    },
+    {
+      "start": 31.897,
+      "end": 32.312,
+      "word": " distracted"
+    },
+    {
+      "start": 32.312,
+      "end": 32.727,
+      "word": " ones."
+    },
+    {
+      "start": 32.907,
+      "end": 33.261,
+      "word": "So"
+    },
+    {
+      "start": 33.261,
+      "end": 33.616,
+      "word": " the"
+    },
+    {
+      "start": 33.616,
+      "end": 33.97,
+      "word": " secret"
+    },
+    {
+      "start": 33.97,
+      "end": 34.324,
+      "word": " is"
+    },
+    {
+      "start": 34.324,
+      "end": 34.679,
+      "word": " simple,"
+    },
+    {
+      "start": 34.679,
+      "end": 35.033,
+      "word": " protect"
+    },
+    {
+      "start": 35.033,
+      "end": 35.388,
+      "word": " one"
+    },
+    {
+      "start": 35.388,
+      "end": 35.742,
+      "word": " block"
+    },
+    {
+      "start": 35.742,
+      "end": 36.096,
+      "word": " of"
+    },
+    {
+      "start": 36.096,
+      "end": 36.451,
+      "word": " time"
+    },
+    {
+      "start": 36.451,
+      "end": 36.805,
+      "word": " and"
+    },
+    {
+      "start": 36.805,
+      "end": 37.16,
+      "word": " guard"
+    },
+    {
+      "start": 37.16,
+      "end": 37.514,
+      "word": " it"
+    },
+    {
+      "start": 37.514,
+      "end": 37.868,
+      "word": " like"
+    },
+    {
+      "start": 37.868,
+      "end": 38.223,
+      "word": " it"
+    },
+    {
+      "start": 38.223,
+      "end": 38.577,
+      "word": " is"
+    },
+    {
+      "start": 38.577,
+      "end": 38.932,
+      "word": " sacred."
+    },
+    {
+      "start": 39.112,
+      "end": 39.445,
+      "word": "That"
+    },
+    {
+      "start": 39.445,
+      "end": 39.779,
+      "word": " is"
+    },
+    {
+      "start": 39.779,
+      "end": 40.112,
+      "word": " a"
+    },
+    {
+      "start": 40.112,
+      "end": 40.446,
+      "word": " powerful"
+    },
+    {
+      "start": 40.446,
+      "end": 40.78,
+      "word": " idea,"
+    },
+    {
+      "start": 40.78,
+      "end": 41.113,
+      "word": " and"
+    },
+    {
+      "start": 41.113,
+      "end": 41.447,
+      "word": " honestly"
+    },
+    {
+      "start": 41.447,
+      "end": 41.78,
+      "word": " it"
+    },
+    {
+      "start": 41.78,
+      "end": 42.114,
+      "word": " changed"
+    },
+    {
+      "start": 42.114,
+      "end": 42.448,
+      "word": " how"
+    },
+    {
+      "start": 42.448,
+      "end": 42.781,
+      "word": " I"
+    },
+    {
+      "start": 42.781,
+      "end": 43.115,
+      "word": " run"
+    },
+    {
+      "start": 43.115,
+      "end": 43.448,
+      "word": " my"
+    },
+    {
+      "start": 43.448,
+      "end": 43.782,
+      "word": " entire"
+    },
+    {
+      "start": 43.782,
+      "end": 44.115,
+      "word": " week."
+    },
+    {
+      "start": 44.295,
+      "end": 44.618,
+      "word": "Anyway,"
+    },
+    {
+      "start": 44.618,
+      "end": 44.941,
+      "word": " let"
+    },
+    {
+      "start": 44.941,
+      "end": 45.264,
+      "word": " us"
+    },
+    {
+      "start": 45.264,
+      "end": 45.587,
+      "word": " take"
+    },
+    {
+      "start": 45.587,
+      "end": 45.91,
+      "word": " a"
+    },
+    {
+      "start": 45.91,
+      "end": 46.232,
+      "word": " quick"
+    },
+    {
+      "start": 46.232,
+      "end": 46.555,
+      "word": " break"
+    },
+    {
+      "start": 46.555,
+      "end": 46.878,
+      "word": " and"
+    },
+    {
+      "start": 46.878,
+      "end": 47.201,
+      "word": " we"
+    },
+    {
+      "start": 47.201,
+      "end": 47.524,
+      "word": " will"
+    },
+    {
+      "start": 47.524,
+      "end": 47.847,
+      "word": " be"
+    },
+    {
+      "start": 47.847,
+      "end": 48.169,
+      "word": " right"
+    },
+    {
+      "start": 48.169,
+      "end": 48.492,
+      "word": " back"
+    },
+    {
+      "start": 48.492,
+      "end": 48.815,
+      "word": " after"
+    },
+    {
+      "start": 48.815,
+      "end": 49.138,
+      "word": " this."
+    },
+    {
+      "start": 49.318,
+      "end": 49.665,
+      "word": "Okay"
+    },
+    {
+      "start": 49.665,
+      "end": 50.012,
+      "word": " we"
+    },
+    {
+      "start": 50.012,
+      "end": 50.36,
+      "word": " are"
+    },
+    {
+      "start": 50.36,
+      "end": 50.707,
+      "word": " back,"
+    },
+    {
+      "start": 50.707,
+      "end": 51.054,
+      "word": " let"
+    },
+    {
+      "start": 51.054,
+      "end": 51.401,
+      "word": " us"
+    },
+    {
+      "start": 51.401,
+      "end": 51.749,
+      "word": " get"
+    },
+    {
+      "start": 51.749,
+      "end": 52.096,
+      "word": " into"
+    },
+    {
+      "start": 52.096,
+      "end": 52.443,
+      "word": " the"
+    },
+    {
+      "start": 52.443,
+      "end": 52.79,
+      "word": " listener"
+    },
+    {
+      "start": 52.79,
+      "end": 53.137,
+      "word": " questions"
+    },
+    {
+      "start": 53.137,
+      "end": 53.485,
+      "word": " for"
+    },
+    {
+      "start": 53.485,
+      "end": 53.832,
+      "word": " this"
+    },
+    {
+      "start": 53.832,
+      "end": 54.179,
+      "word": " episode."
+    }
+  ]
+}

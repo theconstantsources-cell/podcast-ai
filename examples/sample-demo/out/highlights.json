@@ -1,0 +1,28 @@
+{
+  "clips": [
+    {
+      "start": 0.0,
+      "end": 9.497,
+      "duration": 9.497,
+      "score": 4.2,
+      "title": "Welcome back to the show, today we are talking about focus....",
+      "reason": "opens with a question; 9s, 26 words"
+    },
+    {
+      "start": 9.677,
+      "end": 38.932,
+      "duration": 29.255,
+      "score": 9.8,
+      "title": "I think the biggest mistake is that people confuse being...",
+      "reason": "insight cues: actually, because, biggest; 29s, 75 words"
+    },
+    {
+      "start": 39.112,
+      "end": 49.138,
+      "duration": 10.026,
+      "score": 3.5,
+      "title": "That is a powerful idea, and honestly it changed how I run...",
+      "reason": "insight cues: powerful; 10s, 30 words"
+    }
+  ]
+}

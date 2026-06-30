@@ -1,0 +1,21 @@
+{
+  "model": "base",
+  "language": null,
+  "clips": {
+    "num": 3,
+    "min_len": 18.0,
+    "max_len": 60.0
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "libx264",
+    "crf": 20,
+    "preset": "medium"
+  },
+  "subtitles": {
+    "burn_in": true,
+    "max_chars_per_cue": 38,
+    "max_seconds_per_cue": 2.6
+  }
+}

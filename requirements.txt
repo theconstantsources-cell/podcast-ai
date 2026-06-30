@@ -1,0 +1,6 @@
+# Transcription (word-level timestamps). Downloads its model from Hugging Face.
+faster-whisper>=1.0
+
+# System dependencies (not pip-installable):
+#   ffmpeg, ffprobe   -> apt-get install ffmpeg
+#   espeak-ng         -> only for examples/sample-demo (offline TTS)
