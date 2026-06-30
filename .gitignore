@@ -14,3 +14,6 @@ venv/
 
 # Whisper model cache
 .cache/
+
+# Scratch output from processing ad-hoc/user-supplied uploads
+examples/sample-demo/out/user/
